@@ -1,0 +1,2 @@
+# 10010_Layoff_Risk_Assessment_Tool
+2027年，裁员风险评估仪工具
